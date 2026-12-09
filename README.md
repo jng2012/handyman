@@ -25,6 +25,6 @@ Then open http://localhost:8000.
 
 ## Before going live
 
-- Replace every `[bracketed]` placeholder in `index.html` (client quote, email, phone and city).
-- Use a real client quote with the client's permission, or remove the testimonial section.
+- Make sure the commitments (24-hour reply, 3-day workmanship guarantee) match what the business actually offers, and publish the guarantee's terms if there are any.
+- To add testimonials later, use only real quotes with the customer's permission.
 - Review the headline, supporting line and service descriptions, which are sample copy.

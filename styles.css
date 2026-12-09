@@ -103,18 +103,19 @@ nav a { padding: 10px 0; text-decoration: none; }
 .card h3 { font-size: 22px; font-weight: 600; line-height: 1.3; }
 .card p { font-size: 17px; color: var(--text-muted); }
 
-.testimonial { background: var(--band); }
-.testimonial figure {
+.commitments { background: var(--band); }
+.commitments .wrap {
   display: flex;
   flex-direction: column;
-  gap: 32px;
-  max-width: 840px;
-  margin: 0 auto;
-  padding: clamp(80px, 10vw, 128px) 24px;
-  text-align: center;
+  gap: 56px;
+  padding-top: clamp(80px, 10vw, 128px);
+  padding-bottom: clamp(80px, 10vw, 128px);
 }
-.testimonial blockquote { font-size: clamp(24px, 3vw, 32px); line-height: 1.45; }
-.testimonial figcaption { font-size: 16px; color: #cbd1db; }
+.commitments h2 { font-size: clamp(28px, 3.5vw, 36px); font-weight: 500; line-height: 1.2; }
+.commitments .columns { gap: 40px; }
+.commitment { display: flex; flex-direction: column; gap: 12px; padding-top: 24px; border-top: 2px solid var(--accent); }
+.commitment h3 { font-size: 22px; font-weight: 600; line-height: 1.3; }
+.commitment p { font-size: 17px; color: #d3d8e0; }
 
 .site-footer {
   display: flex;

@@ -40,7 +40,14 @@ a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
   padding-top: 24px;
   padding-bottom: 24px;
 }
-.brand { font-size: 18px; font-weight: 600; }
+.brand {
+  display: inline-block;
+  padding: 4px 10px;
+  background: #fff;
+  border-radius: 6px;
+  line-height: 0;
+}
+.brand img { display: block; width: auto; height: 76px; }
 nav { display: flex; gap: 32px; font-size: 16px; }
 nav a { padding: 10px 0; text-decoration: none; }
 
